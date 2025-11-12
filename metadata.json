@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Travel Assistant",
+  "description": "An intelligent travel assistant to help users plan, organize, and optimize their trips. It provides smart itinerary suggestions and a helpful chatbot for travel-related questions.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
